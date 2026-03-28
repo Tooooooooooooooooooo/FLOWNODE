@@ -1,0 +1,5 @@
+{
+  "name": "FlowNode",
+  "description": "A node-based visual flow editor for data pipelines and automation.",
+  "requestFramePermissions": []
+}
